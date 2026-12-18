@@ -1,0 +1,9 @@
+:root { color-scheme: light; background: #f7f4e9; color: #25342b; }
+body { margin: 0; font: 1rem/1.75 system-ui, -apple-system, "PingFang SC", sans-serif; }
+main { box-sizing: border-box; max-width: 44rem; margin: auto; padding: 1.5rem clamp(1.25rem, 5vw, 2.5rem) 3rem; }
+nav { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #d6dacb; padding-bottom: .85rem; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); margin: 1.25em 0 .2em; line-height: 1.25; }
+h2 { font-size: 1.2rem; margin: 1.5em 0 .2em; }
+p { margin: .4em 0 1em; }
+a { color: #245a42; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #245a42; outline-offset: 3px; }
